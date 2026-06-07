@@ -41,7 +41,5 @@ $ cp .env.example .env
 
 Set your environment variables in the `.env` file. Like `OPENAI_API_KEY` value.
 
-
-
-# 
-``` $ conda activate  /opt/anaconda3/envs/mini-rag-app ```
+# Run the FastAPI server
+```$ uvicorn main:app --reload --host 0.0.0.0 --port 5000```
