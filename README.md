@@ -21,7 +21,8 @@ $ conda activate mini-rag
 ### (Optional) Setup you command line interface for better readability
 
 ```bash
-export PS1="\[\033[01;32m\]\u@\h:\w\n\[\033[00m\]\$ "
+export PS1="\[\033[01;32m\]\u@\h:\w\n\[\033[00m\]\$ " #linux
+export PS1=$'%F{green}%n@%m:%~%f\n$ ' #macos
 ```
 
 ## Installation
@@ -39,3 +40,8 @@ $ cp .env.example .env
 ```
 
 Set your environment variables in the `.env` file. Like `OPENAI_API_KEY` value.
+
+
+
+# 
+``` $ conda activate  /opt/anaconda3/envs/mini-rag-app ```
