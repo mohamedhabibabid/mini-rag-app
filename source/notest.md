@@ -20,3 +20,8 @@
     Access it via:
     http://localhost:5000
 -->
+
+
+# boiler plate templates 
+
+# MCV :  (Model-View-Controller) is a popular software design pattern that separates application logic into three distinct layers to organize code and improve maintenance.
