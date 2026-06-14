@@ -43,7 +43,7 @@ async def uppload_data(
         )
 
     project_dir_path=ProjectController().get_project_path(project_id=project_id)
-    file_path, unique_filename = data_controller.generate_unique_filename(
+    file_path, file_id = data_controller.generate_unique_filepath(
         orig_file_name=file.filename,
         project_id=project_id,
     )
@@ -64,6 +64,7 @@ async def uppload_data(
         )
     return JSONResponse(
               content={
-                  "signal" : ResponseSignal.FILE_UPLOADED_SUCCESSFULLY.value
+                  "signal" : ResponseSignal.FILE_UPLOADED_SUCCESSFULLY.value,
+                  "file_id" : file_id
               }
         )
